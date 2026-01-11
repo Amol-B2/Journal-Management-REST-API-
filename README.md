@@ -65,3 +65,6 @@ Copy code
 
 > DB schema screenshot attached below  
 (add MySQL Workbench screenshot here)
+>
+> <img width="1479" height="754" alt="Screenshot 2026-01-11 232203" src="https://github.com/user-attachments/assets/287c0e47-39b0-431b-a586-3270c810295b" />
+
